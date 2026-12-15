@@ -129,13 +129,3 @@
 		&dsi_r66451_amoled_video>;
 	};
 };
-&spmi_bus {
-	qcom,pm8350b@3 {
-		qcom,amoled-ecm@f900 {
-			display-panels = <&dsi_n16t_42_02_0a_dsc_vid
-			&dsi_n16t_36_0f_0b_dsc_vid
-			&dsi_n16t_42_0a_0c_dsc_vid
-			&dsi_r66451_amoled_video>;
-		};
-	};
-};
