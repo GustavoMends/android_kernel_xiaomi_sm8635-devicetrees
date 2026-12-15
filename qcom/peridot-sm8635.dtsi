@@ -172,6 +172,36 @@
     };
 };
 
+&pm8010_m {
+	status = "disabled";
+};
+
+&apps_rsc_drv2 {
+	rpmh-regulator-ldom1 {
+		status = "disabled";
+	};
+
+	rpmh-regulator-ldom2 {
+		status = "disabled";
+	};
+
+	rpmh-regulator-ldom3 {
+		status = "disabled";
+	};
+
+	rpmh-regulator-ldom4 {
+		status = "disabled";
+	};
+
+	rpmh-regulator-ldom6 {
+		status = "disabled";
+	};
+
+	rpmh-regulator-ldom7 {
+		status = "disabled";
+	};
+};
+
 &L13B {
 	regulator-min-microvolt = <3300000>;
 	regulator-max-microvolt = <3300000>;
@@ -688,6 +718,10 @@
 };
 
 &thermal_zones {
+	pm8010m_tz {
+		status = "disabled";
+	};
+
 	cpu_therm {
 		polling-delay-passive = <0>;
 		polling-delay = <0>;
